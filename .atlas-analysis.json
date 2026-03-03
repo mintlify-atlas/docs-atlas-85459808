@@ -1,0 +1,73 @@
+{
+  "projectType": "frontend",
+  "projectName": "XRPL Wallet Connect",
+  "projectDescription": "A Next.js wallet connection template for XRP Ledger with JWT authentication supporting Xaman, GEM, and Crossmark wallets.",
+  "theme": "palm",
+  "primaryColor": "#1E3A8A",
+  "lightColor": "#3B82F6",
+  "darkColor": "#1E40AF",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Get Started",
+        "pages": [
+          "introduction",
+          "quickstart",
+          "installation"
+        ]
+      },
+      {
+        "group": "Wallet Integration",
+        "pages": [
+          "wallets/overview",
+          "wallets/xumm",
+          "wallets/gem",
+          "wallets/crossmark"
+        ]
+      },
+      {
+        "group": "Authentication",
+        "pages": [
+          "authentication/jwt",
+          "authentication/signature-verification"
+        ]
+      },
+      {
+        "group": "API Reference",
+        "pages": [
+          "api/overview",
+          "api/auth",
+          "api/wallet-hook"
+        ]
+      },
+      {
+        "group": "Examples",
+        "pages": [
+          "examples/basic-connection",
+          "examples/jwt-authentication",
+          "examples/error-handling"
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Support for three XRPL wallet providers (Xaman/XUMM, GEM, Crossmark)",
+    "JWT authentication with 7-day expiration",
+    "React hook for wallet management (useWallet)",
+    "Signature verification using XRPL cryptography",
+    "WebSocket-based real-time connection status for XUMM",
+    "Cookie-based session persistence",
+    "Mobile-responsive wallet connection flows"
+  ],
+  "publicApiSurface": [
+    "useWallet(enableJwt: boolean): UseWalletReturn",
+    "POST /api/auth - Verify JWT token",
+    "GET /api/auth/xumm/createpayload - Create XUMM signin payload",
+    "GET /api/auth/xumm/getpayload - Get XUMM payload status",
+    "GET /api/auth/xumm/checksign - Verify XUMM signature",
+    "GET /api/auth/gem/nonce - Get GEM wallet nonce",
+    "POST /api/auth/gem/checksign - Verify GEM signature",
+    "GET /api/auth/crossmark/hash - Get Crossmark hash",
+    "POST /api/auth/crossmark/checksign - Verify Crossmark signature"
+  ]
+}
